@@ -1,0 +1,64 @@
+<a name="sumonoir"></a>
+<img src="assets/header.webp" width="100%" alt="SumoNoir. Moonlight over a mountain lake.">
+
+<p align="center"><b>Veteran · Artist · IT enthusiast</b></p>
+
+From Ukraine. I make game mods and build extensions and themes for SillyTavern.
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+[![A gold trophy against a neon sunset over the bay](assets/achievements.webp)][achievements]
+
+**[SumoNoir Achievements][achievements]**<br>
+<sub>Rust · 15 stars</sub>
+
+Track achievements in the GTA VI PC ports with unlock alerts, a progress list and a 100% checklist.
+
+</td>
+<td width="50%" valign="top">
+
+[![Two theatre masks facing off over a chessboard](assets/ai-player.webp)][ai-player]
+
+**[AI Player][ai-player]**<br>
+<sub>JavaScript</sub>
+
+Watch two AI models roleplay in SillyTavern. One plays your persona.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[![A silver pocket watch in violet smoke under the moon](assets/aishiteru.webp)][aishiteru]
+
+**[Aishiteru][aishiteru]**<br>
+<sub>CSS</sub>
+
+A dark Re:Zero fan theme for SillyTavern 1.19+ with Satella’s shadow hands, a pocket watch swipe counter and one-click install.
+
+</td>
+<td width="50%" valign="top">
+
+[![Glowing cards rising from a wooden library catalogue](assets/prompt-library.webp)][prompt-library]
+
+**[Prompt Library][prompt-library]**<br>
+<sub>JavaScript</sub>
+
+Save roleplay prompts in SillyTavern and inject them into individual chats like Author’s Note.
+
+</td>
+</tr>
+</table>
+
+<sub><strong>Currently</strong> working on mods for the GTA VI PC ports.</sub>
+
+<p align="center"><sub><a href="#sumonoir">↑ Back to top</a></sub></p>
+
+[achievements]: https://github.com/Sumo1433/SumoNoir-Achievements
+[ai-player]: https://github.com/Sumo1433/SillyTavern-AI-Player
+[aishiteru]: https://github.com/Sumo1433/Aishiteru-Theme-ST
+[prompt-library]: https://github.com/Sumo1433/SillyTavern-Prompt-Library
