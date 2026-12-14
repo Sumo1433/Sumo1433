@@ -56,6 +56,8 @@ Save roleplay prompts in SillyTavern and inject them into individual chats like 
 
 <sub><strong>Currently</strong> working on mods for the GTA VI PC ports.</sub>
 
+<img src="assets/vhb-wip.svg" height="44" alt="Vice Harbor Butcher, in development">
+
 <p align="center"><sub><a href="#sumonoir">↑ Back to top</a></sub></p>
 
 [achievements]: https://github.com/Sumo1433/SumoNoir-Achievements

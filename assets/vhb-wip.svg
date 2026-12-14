@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="44" viewBox="0 0 440 44" role="img" aria-label="Vice Harbor Butcher, in development">
+  <style>
+    .t { font: 700 15px "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 2.4px; fill: #f2e9e4; }
+    .s { font: 600 11px "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #e0485f; }
+    .dot { fill: #e0485f; animation: beat 1.6s ease-in-out infinite; transform-origin: 26px 22px; }
+    .ring { fill: none; stroke: #e0485f; stroke-width: 1.5; animation: ring 1.6s ease-out infinite; transform-origin: 26px 22px; }
+    .shine { animation: sweep 4.5s ease-in-out infinite; }
+    @keyframes beat { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    @keyframes ring { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
+    @keyframes sweep { 0%, 55% { transform: translateX(-160px); } 100% { transform: translateX(560px); } }
+    @media (prefers-reduced-motion: reduce) { .dot, .ring, .shine { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#1a1420"/>
+      <stop offset="1" stop-color="#2a1a24"/>
+    </linearGradient>
+    <linearGradient id="gl" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pill"><rect x="1" y="1" width="438" height="42" rx="21"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="438" height="42" rx="21" fill="url(#bg)" stroke="#e0485f" stroke-opacity=".55"/>
+  <g clip-path="url(#pill)"><rect class="shine" x="0" y="0" width="120" height="44" fill="url(#gl)"/></g>
+  <circle class="ring" cx="26" cy="22" r="5"/>
+  <circle class="dot" cx="26" cy="22" r="5"/>
+  <text class="t" x="44" y="27.5">VICE HARBOR BUTCHER</text>
+  <text class="s" x="300" y="27">IN DEVELOPMENT</text>
+</svg>
