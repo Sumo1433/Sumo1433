@@ -5,6 +5,19 @@
 
 From Ukraine. I make game mods and build extensions and themes for SillyTavern.
 
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <b>☕ Support my work</b><br>
+        <sub>All my projects are free and made in my spare time. Your support can significantly speed up development.</sub><br><br>
+        <a href="https://ko-fi.com/sumonoir"><img src="https://img.shields.io/badge/Ko--fi-Support%20SumoNoir-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support SumoNoir on Ko-fi"></a>
+        <a href="https://fluxer.gg/DeSYaLzc"><img src="https://img.shields.io/badge/Fluxer-Join%20the%20server-b88cf0?style=for-the-badge" alt="Join the SumoNoir Fluxer server"></a>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ## Projects
 
 <table>
