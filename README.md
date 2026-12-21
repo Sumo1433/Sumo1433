@@ -20,6 +20,13 @@ From Ukraine. I make game mods and build extensions and themes for SillyTavern.
 
 ## Projects
 
+[![Vice Harbor Butcher, a story mod for GTA VI](assets/vhb.jpg)][vhb]
+
+**[Vice Harbor Butcher][vhb]** (Dexter mod)<br>
+<sub>C++ · pre-alpha on New Year's Eve</sub>
+
+A story mod for GTA VI. Stalk, sedate with M99, dismember, bag the remains, clean up the evidence and dump it at sea. Witnesses, wanted levels and medics react.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -27,7 +34,7 @@ From Ukraine. I make game mods and build extensions and themes for SillyTavern.
 [![A gold trophy against a neon sunset over the bay](assets/achievements.webp)][achievements]
 
 **[SumoNoir Achievements][achievements]**<br>
-<sub>Rust · 15 stars</sub>
+<sub>Rust · 47 stars</sub>
 
 Track achievements in the GTA VI PC ports with unlock alerts, a progress list and a 100% checklist.
 
@@ -67,12 +74,11 @@ Save roleplay prompts in SillyTavern and inject them into individual chats like 
 </tr>
 </table>
 
-<sub><strong>Currently</strong> working on mods for the GTA VI PC ports.</sub>
-
-<img src="assets/vhb-wip.svg" height="44" alt="Vice Harbor Butcher, in development">
+<sub><strong>Currently</strong> working on Vice Harbor Butcher. Pre-alpha on New Year's Eve.</sub>
 
 <p align="center"><sub><a href="#sumonoir">↑ Back to top</a></sub></p>
 
+[vhb]: https://github.com/Sumo1433/vice-harbor-butcher
 [achievements]: https://github.com/Sumo1433/SumoNoir-Achievements
 [ai-player]: https://github.com/Sumo1433/SillyTavern-AI-Player
 [aishiteru]: https://github.com/Sumo1433/Aishiteru-Theme-ST
