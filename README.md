@@ -23,9 +23,9 @@ From Ukraine. I make game mods and build extensions and themes for SillyTavern.
 [![Vice Harbor Butcher, a story mod for GTA VI](assets/vhb.jpg)][vhb]
 
 **[Vice Harbor Butcher][vhb]** (Dexter mod)<br>
-<sub>C++ · pre-alpha on New Year's Eve</sub>
+<sub>C++ · pre-alpha 1.1.0 is out · 15 stars · <a href="https://github.com/Sumo1433/vice-harbor-butcher/releases/tag/v1.1.0">Download</a></sub>
 
-A story mod for GTA VI. Stalk, sedate with M99, dismember, bag the remains, clean up the evidence and dump it at sea. Witnesses, wanted levels and medics react.
+A Dexter mod for GTA 6 (GTA VI). Stalk, sedate with M99, dismember, bag the remains, clean up the evidence and dump it at sea. Witnesses, wanted levels and medics react. Own 3D models and animations, 9 languages, keyboard and gamepad. Works on its own, VISE is not needed.
 
 <table>
 <tr>
@@ -34,7 +34,7 @@ A story mod for GTA VI. Stalk, sedate with M99, dismember, bag the remains, clea
 [![A gold trophy against a neon sunset over the bay](assets/achievements.webp)][achievements]
 
 **[SumoNoir Achievements][achievements]**<br>
-<sub>Rust · 47 stars</sub>
+<sub>Rust · 66 stars</sub>
 
 Track achievements in the GTA VI PC ports with unlock alerts, a progress list and a 100% checklist.
 
@@ -74,7 +74,7 @@ Save roleplay prompts in SillyTavern and inject them into individual chats like 
 </tr>
 </table>
 
-<sub><strong>Currently</strong> working on Vice Harbor Butcher. Pre-alpha on New Year's Eve.</sub>
+<sub><strong>Currently</strong> working on Vice Harbor Butcher. Next: the story, the targets and the Code.</sub>
 
 <p align="center"><sub><a href="#sumonoir">↑ Back to top</a></sub></p>
 
